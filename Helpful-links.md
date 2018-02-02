@@ -5,3 +5,7 @@ Here is one for Git.
 https://www.datacamp.com/courses/introduction-to-git-for-data-science
 
 
+Github has a desktop tool for Mac here https://desktop.github.com/
+
+
+
